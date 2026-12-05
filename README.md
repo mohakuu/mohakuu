@@ -1,9 +1,25 @@
-![](https://img.shields.io/github/last-commit/thruc/thruc/main?style=social)
+<h1>
+  <img src="assets/profile-banner.webp" alt="mohaku" width="100%">
+</h1>
 
-![](https://komarev.com/ghpvc/?username=thruc)
+Web アプリを作ったり、Python でデータを集めて予測モデルを試したりしています。
 
-[![](https://raw.githubusercontent.com/thruc/thruc/main/profile-summary-card-output/vue/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+## プロジェクト
 
-[![](https://raw.githubusercontent.com/thruc/thruc/main/profile-summary-card-output/vue/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/thruc/thruc/main/profile-summary-card-output/vue/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/thruc/thruc/main/profile-summary-card-output/vue/3-stats.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+**[portfolio](https://github.com/mohakuu/portfolio)** · `Next.js` · `TypeScript` · `microCMS`\
+制作物を紹介するポートフォリオ。
+
+**[practice_django](https://github.com/mohakuu/practice_django)** · `Django` · `Python`\
+掲示板、ToDo アプリ、API の実装を試したリポジトリ。
+
+**[predict_keiba](https://github.com/mohakuu/predict_keiba)** · `Python` · `Jupyter`\
+競馬データの収集からデータセット作成、予測モデルの学習までを試したプロジェクト。
+
+[すべての公開リポジトリを見る →](https://github.com/mohakuu?tab=repositories)
+
+## GitHub アクティビティ
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/0-profile-details.svg">
+  <img src="profile-summary-card-output/github/0-profile-details.svg" alt="mohakuu の GitHub コントリビューションの推移と公開リポジトリ数">
+</picture>
