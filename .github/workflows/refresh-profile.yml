@@ -1,0 +1,65 @@
+name: Refresh profile activity
+
+on:
+  schedule:
+    - cron: '27 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/refresh-profile.yml
+      - scripts/update-recent-repositories.py
+      - scripts/render-contributions.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Refresh and publish profile
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+          refresh_profile() {
+            python3 scripts/update-recent-repositories.py
+            python3 scripts/render-contributions.py
+            git add -- README.md assets/contributions.svg
+            if ! git diff --cached --quiet; then
+              git commit -m 'Refresh profile activity'
+            fi
+          }
+
+          previous_head=$(git rev-parse HEAD)
+          refresh_profile
+          if [ "$(git rev-parse HEAD)" = "$previous_head" ]; then
+            exit 0
+          fi
+          if git push origin HEAD:refs/heads/main; then
+            exit 0
+          fi
+
+          # Regenerate once if another workflow advanced main before the push.
+          git fetch origin main
+          latest_head=$(git rev-parse FETCH_HEAD)
+          if [ "$latest_head" = "$previous_head" ] || ! git merge-base --is-ancestor "$previous_head" "$latest_head"; then
+            exit 1
+          fi
+
+          git switch --detach "$latest_head"
+          refresh_profile
+          if [ "$(git rev-parse HEAD)" != "$latest_head" ]; then
+            git push origin HEAD:refs/heads/main
+          fi

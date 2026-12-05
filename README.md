@@ -1,8 +1,18 @@
-<h1>
-  <img src="assets/profile-banner.webp" alt="mohaku" width="100%">
-</h1>
+![mohaku](assets/profile-banner.webp)
 
-Web アプリを作ったり、Python でデータを集めて予測モデルを試したりしています。
+Web アプリ開発、Python でのデータ分析、Rust の練習コードを公開しています。
+
+[最近の更新](#最近の更新) · [プロジェクト](#プロジェクト) · [コントリビューション](#コントリビューション)
+
+## 最近の更新
+
+<!-- recent-repositories:start -->
+
+**[practice_rust](https://github.com/mohakuu/practice_rust)** · `Rust` · 2026年12月5日に更新
+
+<!-- recent-repositories:end -->
+
+[公開リポジトリを更新順に見る →](https://github.com/mohakuu?tab=repositories&sort=updated)
 
 ## プロジェクト
 
@@ -15,11 +25,8 @@ Web アプリを作ったり、Python でデータを集めて予測モデルを
 **[predict_keiba](https://github.com/mohakuu/predict_keiba)** · `Python` · `Jupyter`\
 競馬データの収集からデータセット作成、予測モデルの学習までを試したプロジェクト。
 
-[すべての公開リポジトリを見る →](https://github.com/mohakuu?tab=repositories)
+## コントリビューション
 
-## GitHub アクティビティ
+[![過去26週間のコントリビューションを立体表示したグラフ](assets/contributions.svg)](https://github.com/mohakuu?tab=overview#js-contribution-activity)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/0-profile-details.svg">
-  <img src="profile-summary-card-output/github/0-profile-details.svg" alt="mohakuu の GitHub コントリビューションの推移と公開リポジトリ数">
-</picture>
+色と高さが、日ごとの活動量を表します。[GitHub で活動の詳細を見る →](https://github.com/mohakuu?tab=overview#js-contribution-activity)
