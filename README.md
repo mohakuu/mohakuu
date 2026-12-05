@@ -2,7 +2,7 @@
 
 Web アプリ開発、Python でのデータ分析、Rust の練習コードを公開しています。
 
-[最近の更新](#最近の更新) · [プロジェクト](#プロジェクト) · [コントリビューション](#コントリビューション)
+[最近の更新](#user-content-最近の更新) · [プロジェクト](#user-content-プロジェクト) · [コントリビューション](#user-content-コントリビューション)
 
 ## 最近の更新
 
@@ -27,6 +27,6 @@ Web アプリ開発、Python でのデータ分析、Rust の練習コードを�
 
 ## コントリビューション
 
-[![過去26週間のコントリビューションを立体表示したグラフ](assets/contributions.svg)](https://github.com/mohakuu?tab=overview#js-contribution-activity)
+![過去26週間のコントリビューションを立体表示したグラフ](assets/contributions.svg)
 
-色と高さが、日ごとの活動量を表します。[GitHub で活動の詳細を見る →](https://github.com/mohakuu?tab=overview#js-contribution-activity)
+色と高さが、日ごとの活動量を表します。
