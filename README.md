@@ -8,7 +8,7 @@ Web アプリ開発、Python でのデータ分析、Rust の練習コードを�
 
 <!-- recent-repositories:start -->
 
-**[portfolio](https://github.com/mohakuu/portfolio)** · `TypeScript` · 2026年12月6日に更新
+**[playground](https://github.com/mohakuu/playground)** · `Python` · 2026年12月7日に更新
 
 <!-- recent-repositories:end -->
 
