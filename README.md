@@ -16,14 +16,14 @@ Web アプリ開発、Python でのデータ分析、Rust の練習コードを�
 
 ## プロジェクト
 
-**[portfolio](https://github.com/mohakuu/portfolio)** · `Next.js` · `TypeScript` · `microCMS`\
-制作物を紹介するポートフォリオ。
+**[portfolio](https://github.com/mohakuu/portfolio)** · `Next.js` · `TypeScript`\
+制作物を紹介するポートフォリオ。ページの内容は Markdown で管理しています。
 
-**[practice_django](https://github.com/mohakuu/practice_django)** · `Django` · `Python`\
-掲示板、ToDo アプリ、API の実装を試したリポジトリ。
+**[playground](https://github.com/mohakuu/playground)** · `Ruby` · `Go` · `Python` · `Rust` · `TypeScript`\
+Web アプリ、CLI、ツールなど、言語やフレームワークを試したコードをまとめたリポジトリ。
 
-**[predict_keiba](https://github.com/mohakuu/predict_keiba)** · `Python` · `Jupyter`\
-競馬データの収集からデータセット作成、予測モデルの学習までを試したプロジェクト。
+**[predict-keiba](https://github.com/mohakuu/predict-keiba)** · `Python` · `Keras` · `Jupyter`\
+netkeiba.com の過去レース結果を集め、1 着になる馬番を予測するモデルを学習したプロジェクト。
 
 ## コントリビューション
 

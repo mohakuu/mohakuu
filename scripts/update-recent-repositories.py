@@ -12,10 +12,12 @@ START = "<!-- recent-repositories:start -->"
 END = "<!-- recent-repositories:end -->"
 JST = timezone(timedelta(hours=9), "JST")
 PAGE_SIZE = 100
+RECENT_COUNT = 5
 MAX_PAGES = 10
 
 
-def latest_repository_line():
+def recent_repository_lines():
+    lines = []
     for page in range(1, MAX_PAGES + 1):
         url = (
             f"https://api.github.com/users/{OWNER}/repos"
@@ -37,12 +39,19 @@ def latest_repository_line():
         for repository in repositories:
             line = repository_line(repository)
             if line is not None:
-                return line
+                lines.append(line)
+                if len(lines) == RECENT_COUNT:
+                    return lines
 
         if len(repositories) < PAGE_SIZE:
-            return f"[公開リポジトリの一覧を見る](https://github.com/{OWNER}?tab=repositories)"
+            break
+    else:
+        if not lines:
+            raise ValueError("Reached the page limit while checking public repositories")
 
-    raise ValueError("Reached the page limit while checking public repositories")
+    if not lines:
+        return [f"[公開リポジトリの一覧を見る](https://github.com/{OWNER}?tab=repositories)"]
+    return lines
 
 
 def repository_line(repository):
@@ -100,8 +109,8 @@ def update_readme(path):
         raise ValueError("The recent-repositories markers are out of order")
 
     newline = "\r\n" if lines[start].endswith("\r\n") else "\n"
-    snapshot = latest_repository_line()
-    section = newline.join(("", snapshot, "", ""))
+    snapshot = [f"- {line}" for line in recent_repository_lines()]
+    section = newline.join(("", *snapshot, "", ""))
     updated = "".join(lines[: start + 1]) + section + "".join(lines[end:])
     if updated == original:
         return
