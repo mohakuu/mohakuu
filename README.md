@@ -8,8 +8,8 @@ Web アプリ開発、Python でのデータ分析、Rust の練習コードを�
 
 <!-- recent-repositories:start -->
 
-- **[playground](https://github.com/mohakuu/playground)** · `Python` · 2026年12月23日に更新
-- **[portfolio](https://github.com/mohakuu/portfolio)** · `TypeScript` · 2026年12月22日に更新
+- **[playground](https://github.com/mohakuu/playground)** · `Python` · 2026年12月24日に更新
+- **[portfolio](https://github.com/mohakuu/portfolio)** · `TypeScript` · 2026年12月24日に更新
 - **[mohakuu.github.io](https://github.com/mohakuu/mohakuu.github.io)** · `TypeScript` · 2026年12月16日に更新
 - **[predict-keiba](https://github.com/mohakuu/predict-keiba)** · `Jupyter Notebook` · 2026年12月15日に更新
 - **[remind-line-bot](https://github.com/mohakuu/remind-line-bot)** · `JavaScript` · 2026年12月15日に更新
